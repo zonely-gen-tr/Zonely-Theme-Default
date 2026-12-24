@@ -1,7 +1,7 @@
 {
   "id": "Default",
   "name": "Default",
-  "version": "5.1.0",
+  "version": "5.1.1",
   "author": "Zonely",
   "description": "Start a Zonely community with illustrated news cards, player rankings and a familiar light or dark layout.",
   "public": true,
@@ -16,8 +16,8 @@
   "storageMode": "standalone",
   "assetMode": "php-static",
   "interiorFramework": "bootstrap",
-  "previewLight": "/Files/Src/Views/Themes/Default/Assets/img/preview-light.png",
-  "previewDark": "/Files/Src/Views/Themes/Default/Assets/img/preview-dark.png",
+  "previewLight": "Assets/img/preview-light.png",
+  "previewDark": "Assets/img/preview-dark.png",
   "previewAccent": "#6c38ac",
   "localizedDescriptions": {
     "cs_CZ": "Jednoduchý a vyvážený motiv.",

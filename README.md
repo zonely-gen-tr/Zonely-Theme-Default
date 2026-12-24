@@ -2,11 +2,15 @@
 
 Start a Zonely community with illustrated news cards, player rankings and a familiar light or dark layout.
 
-[Download Default 5.1.0](https://github.com/zonely-gen-tr/Zonely-Theme-Default/releases/download/v5.1.0/Zonely-Default-5.1.0-88bd0cc31e36cf02.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Default/releases/latest) · [Checksums](SHA256SUMS.txt)
+[Download Default 5.1.1](https://github.com/zonely-gen-tr/Zonely-Theme-Default/releases/download/v5.1.1/Zonely-Default-5.1.1-a3e8f365bb2a78d9.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Default/releases/latest) · [Checksums](SHA256SUMS.txt)
+
+## Theme preview
 
 | Light | Dark |
 | --- | --- |
-| ![Default in light mode](preview/light.webp) | ![Default in dark mode](preview/dark.webp) |
+| ![Default in light mode](showcase/Default-light.webp) | ![Default in dark mode](showcase/Default-dark.webp) |
+
+[Open the full light preview](showcase/Default-light.webp) · [Open the full dark preview](showcase/Default-dark.webp)
 
 ## Use Default
 
